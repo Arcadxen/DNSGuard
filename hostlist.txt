@@ -17,6 +17,7 @@ adservice.google.co.nz
 ads.youtube.com
 ads.google.com
 youtubeads.googleapis.com
+googlevideo.com
 
 # Advertising measurement and tracking
 www.google-analytics.com
